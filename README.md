@@ -1,6 +1,6 @@
 # Piyush Pandey’s ad-making method
 
-A knowledge graph synthesized from two TEDx talks and the BarberShop interview. The arrows represent relationships inferred from Pandey’s examples and explanations. He presents the principles across these conversations without prescribing this exact sequence.
+A knowledge graph synthesized from two TEDx talks, the BarberShop interview, and the Kreative Talkative interview. The arrows represent relationships inferred from Pandey’s examples and explanations. He presents the principles across these conversations without prescribing this exact sequence.
 
 ```mermaid
 flowchart TD
@@ -46,6 +46,9 @@ flowchart TD
     M -->|informs| B
     M -->|can reveal a new audience or use case| F
     N -->|qualifies how to interpret feedback| K
+    O["Observe and remember life outside work"] -->|supplies material| B
+    P["Give junior creatives ownership and coaching"] -->|builds| I
+    Q["Choose impact for the audience"] -->|sets the standard for| A
 ```
 
 ## Put the graph to work
@@ -64,6 +67,19 @@ flowchart TD
 | Create conditions for good work | Does the brief leave room for discovery? Can a better suggestion come from anywhere? | He describes open-ended client briefs, humility about feedback, and building a team by giving people room to do the work they want to do. [BarberShop, 30:02](https://www.youtube.com/watch?v=APU6KeQAANU&t=1802s) · [BarberShop, 36:00](https://www.youtube.com/watch?v=APU6KeQAANU&t=2160s) · [BarberShop, 49:16](https://www.youtube.com/watch?v=APU6KeQAANU&t=2956s) |
 | Learn from audience response | What can viewers retell? What do they connect to the brand? | He uses willingness to retell a story as a sign of engagement and says the audience decides how far an idea goes. The two questions are working checks derived from his comments. [BarberShop, 8:54](https://www.youtube.com/watch?v=APU6KeQAANU&t=534s) · [BarberShop, 25:01](https://www.youtube.com/watch?v=APU6KeQAANU&t=1501s) |
 
+## Additional lessons from Heart Over Mind
+
+The interview mixes Pandey’s accounts with recollections from colleagues. Use the following as creative practices to try. They are drawn from the speakers’ accounts and the chapter times are approximate.
+
+| Practice | How to use it | Evidence |
+|---|---|---|
+| Gather material outside the brief | Remember the gestures, phrases, relationships and routines you encounter. Revisit them when a brief gives them a purpose. | Pandey describes lived experience as raw material that becomes creative work after reflection. [Heart Over Mind, 21:20](https://www.youtube.com/watch?v=-dJBOazLgbU&t=1280s) |
+| Speak in the audience’s everyday idiom | Start with how the people affected actually speak and what they care about, including the family and household contexts where decisions happen. | Pandey connects his shift in Indian advertising to wanting to reach people emotionally in their own context. [Heart Over Mind, 12:55](https://www.youtube.com/watch?v=-dJBOazLgbU&t=775s) |
+| Choose impact as the creative standard | Define the audience action or value before picking a treatment. For a low-budget brief, focus on the contribution the team and each collaborator can make. | Pandey distinguishes the concept and writing contributions on Mile Sur, and recalls the people and resource constraints behind the Pulse Polio work. He discusses awards as a bonus. [Heart Over Mind, 15:25](https://www.youtube.com/watch?v=-dJBOazLgbU&t=925s) |
+| Build a team that can originate work | Share ideas early, give collaborators real ownership, and coach through revisions. Offer opportunities before someone is expected to lead alone. | Pandey describes teaching, encouraging and backing people. He uses cricket to explain why a strong bench needs actual playing time. [Heart Over Mind, 29:01](https://www.youtube.com/watch?v=-dJBOazLgbU&t=1741s) · [Heart Over Mind, 34:19](https://www.youtube.com/watch?v=-dJBOazLgbU&t=2059s) |
+| Keep feedback specific and preserve momentum | Recognize contributions explicitly. When a pitch misses, identify a productive revision and give the team another opportunity to present it. | A colleague recalls a rejected pitch and Pandey describes treating a second round as a fresh innings. [Heart Over Mind, 35:41](https://www.youtube.com/watch?v=-dJBOazLgbU&t=2141s) |
+| Test the idea across formats | Ask what survives if an idea moves from audio to film or to a different product in the range. Keep the audience-facing idea legible in the new treatment. | Pandey recalls a radio idea that became a film and then a Fevicol execution, and describes engagement as the link across later films. [Heart Over Mind, 49:34](https://www.youtube.com/watch?v=-dJBOazLgbU&t=2974s) |
+
 ## Example application to Parcely
 
 **Job.** Help the audience understand what changes when a parcel reaches the flat instead of stopping at the gate.
@@ -76,8 +92,9 @@ flowchart TD
 
 ## Source coverage
 
-The two TEDx talks were reviewed through timestamped speech transcripts. The podcast was reviewed through captions, with relevant passages cross-checked against the chapter times. Transcript errors are possible, particularly during clips and switches between Hindi and English. The graph paraphrases the material and uses approximate time anchors. It focuses on reusable ad-making decisions, including how to brief and support creative teams.
+The two TEDx talks were reviewed through timestamped speech transcripts. The BarberShop interview was reviewed through captions. Heart Over Mind was reviewed through timestamped speech transcription, with Hindi and English passages paraphrased where clear. Transcript errors are possible, particularly during clips and switches between Hindi and English. The graph paraphrases the material and uses approximate time anchors. It focuses on reusable ad-making decisions, including how to brief and support creative teams.
 
 - [How to narrate an unforgettable story, TEDxBITSGoa](https://www.youtube.com/watch?v=HJZL-pdXecY)
 - [Change and constant are like body and soul, TEDxPanchgani](https://www.youtube.com/watch?v=c7_8g3-Gq_k)
-- [Piyush Pandey on advertising and storytelling, The BarberShop with Shantanu](https://www.youtube.com/watch?v=APU6KeQAANU)
+- [Piyush Pandey on advertising and storytelling, The BarberShop with Shantanu](https://www.youtube.com/watch?v=APU6KeQAANU&t=2s)
+- [Heart Over Mind, Kreative Talkative](https://www.youtube.com/watch?v=-dJBOazLgbU)
